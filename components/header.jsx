@@ -2,7 +2,7 @@ import { SignedIn, SignedOut, SignInButton, SignUpButton, UserButton } from "@cl
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "./ui/button";
-import { ChevronDown, FileText, GraduationCap, LayoutDashboard, PenBox, StarsIcon } from "lucide-react";
+import { Bot, ChevronDown, FileText, GraduationCap, LayoutDashboard, PenBox, StarsIcon } from "lucide-react";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "./ui/dropdown-menu";
 import { checkUser } from "@/lib/checkuser";
 
@@ -61,6 +61,12 @@ const Header = async () => {
               <Link href={"/interview"} className="flex items-center gap-2">
                 <GraduationCap className="h-4 w-4" />
                 <span>Interview Preparation</span>
+                </Link>
+              </DropdownMenuItem>
+              <DropdownMenuItem>
+              <Link href={"/helper"} className="flex items-center gap-2">
+                <Bot className="h-4 w-4" />
+                <span>AI Helper</span>
                 </Link>
               </DropdownMenuItem>
             </DropdownMenuContent>
